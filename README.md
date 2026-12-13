@@ -1,28 +1,31 @@
-# Hi, I'm Nivedita!
+# Hi, I'm Nivedita 👋
 
-I'm a Computer Science Engineering student interested in software development, problem-solving, and exploring new technologies.
-Currently learning C++, Data Structures & Algorithms, and web development. I enjoy experimenting with code, working on projects, and understanding how things work.
+CS engineering student. I'm learning to code mostly because I like figuring out how things work, and I'd rather break something and fix it than just read about it.
 
-### What I'm Learning
-- C++ and Data Structures & Algorithms
-- Java
-- HTML, CSS and JavaScript
-- Git and GitHub
+Right now I'm deep into C++ and data structures & algorithms, and slowly getting better at building things for the web.
 
-### Languages & Tools
-`C` `C++` `Java` `HTML` `CSS` `JavaScript` `Git` `GitHub`
+## What I'm working on
 
-### Beyond Coding
-- Good communication and interpersonal skills.
-- Enjoy working in teams and collaborating with people.
-- Interested in organizing events and taking up responsibilities.
-- Curious, adaptable, and always open to new experiences.
+- Solving DSA problems in C++ 
+- Learning Java alongside it
+- Building small web projects with HTML, CSS and JavaScript
+- Getting comfortable with Git and GitHub, which is what this profile is for
 
-### Currently Working On
-- Improving my problem-solving skills.
-- Building practical development projects.
-- Exploring opportunities to learn and grow as a developer.
+
+## Tools I use
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## Outside the code
+
+I like working with people. I enjoy organizing events, and I tend to be the one who volunteers to take things on. 
 
 ### Let's Connect
 - [LinkedIn](https://www.linkedin.com/in/nivedita-prasad-72ab173b3/)
-- [GitHub](https://github.com/npnivedita06-commits)
